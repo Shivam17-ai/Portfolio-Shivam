@@ -2,9 +2,9 @@ import { useEffect, useRef, useState } from 'react'
 import './Skills.css'
 
 const SKILLS = [
-  { name: 'React.js',     cat: 'Frontend',  color: '#06b6d4', level: 'Advanced',     val: 92 },
-  { name: 'JavaScript',   cat: 'Frontend',  color: '#f59e0b', level: 'Advanced',     val: 95 },
-  { name: 'HTML5',        cat: 'Frontend',  color: '#f97316', level: 'Advanced',     val: 90 },
+  { name: 'React.js',     cat: 'Frontend',  color: '#06b6d4', level: 'Intermediate', val: 80 },
+  { name: 'JavaScript',   cat: 'Frontend',  color: '#f59e0b', level: 'Intermediate', val: 80 },
+  { name: 'HTML5',        cat: 'Frontend',  color: '#f97316', level: 'Intermediate', val: 78 },
   { name: 'CSS3',         cat: 'Frontend',  color: '#38bdf8', level: 'Advanced',     val: 88 },
   { name: 'Tailwind CSS', cat: 'Frontend',  color: '#06b6d4', level: 'Advanced',     val: 90 },
   { name: 'ShadCN UI',    cat: 'Frontend',  color: '#8b5cf6', level: 'Intermediate', val: 82 },
