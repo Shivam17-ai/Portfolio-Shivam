@@ -31,9 +31,6 @@ const SKILLS = [
   { name: 'Matplotlib',   cat: 'Data',      color: '#f97316', level: 'Intermediate', val: 70 },
   { name: 'PowerBI',      cat: 'Data',      color: '#f59e0b', level: 'Intermediate', val: 74 },
   { name: 'Groq AI',      cat: 'Other',     color: '#a78bfa', level: 'Intermediate', val: 82 },
-  { name: 'EVM Blockchain',cat:'Other',     color: '#ec4899', level: 'Intermediate', val: 72 },
-  { name: 'ESP-32',       cat: 'Other',     color: '#10b981', level: 'Intermediate', val: 68 },
-  { name: 'Twilio / Cloudinary', cat: 'Other', color: '#38bdf8', level: 'Intermediate', val: 74 },
 ]
 
 const CATS = [
