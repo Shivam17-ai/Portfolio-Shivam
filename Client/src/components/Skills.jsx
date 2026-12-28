@@ -11,7 +11,7 @@ const SKILLS = [
   { name: 'Node.js',      cat: 'Backend',   color: '#10b981', level: 'Advanced',     val: 88 },
   { name: 'Express.js',   cat: 'Backend',   color: '#10b981', level: 'Advanced',     val: 86 },
   { name: 'Python',       cat: 'Backend',   color: '#3b82f6', level: 'Intermediate', val: 80 },
-  { name: 'Java',         cat: 'Backend',   color: '#f97316', level: 'Intermediate', val: 75 },
+  { name: 'Java',         cat: 'Backend',   color: '#f97316', level: 'Advanced',     val: 88 },
   { name: 'REST APIs',    cat: 'Backend',   color: '#34d399', level: 'Advanced',     val: 90 },
   { name: 'Socket.IO',    cat: 'Backend',   color: '#a78bfa', level: 'Intermediate', val: 80 },
   { name: 'MongoDB',      cat: 'Database',  color: '#10b981', level: 'Advanced',     val: 86 },
