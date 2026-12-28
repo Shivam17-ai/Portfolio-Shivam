@@ -3,16 +3,6 @@ import './Timeline.css'
 
 const ITEMS = [
   {
-    type: 'exp',
-    icon: '💼', color: '#06b6d4',
-    title: 'Full Stack Intern',
-    org:   'D.K. PHARMA',
-    period:'May 2026 – July 2026',
-    badge: 'Internship',
-    desc:  'Developed and optimized full-stack internal sales dashboards using React.js and Node.js to track regional performance metrics. Designed responsive data visualization widgets, multi-column filtering tables, and secure RESTful APIs integrated with SQL databases.',
-    tags:  ['JavaScript', 'React.js', 'Node.js', 'SQL', 'REST APIs'],
-  },
-  {
     type: 'edu',
     icon: '🎓', color: '#7c3aed',
     title: 'B.Tech — Computer Science & Engineering',

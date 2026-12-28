@@ -4,7 +4,7 @@ import './About.css'
 const STATS = [
   { value: 4,    suffix: '+', label: 'Projects Shipped' },
   { value: 7.75, suffix: '',  label: 'CGPA at NSUT'     },
-  { value: 2,    suffix: '',  label: 'Internships'      },
+  { value: 1,    suffix: '',  label: 'Internship'       },
   { value: 3,    suffix: '+', label: 'Years of Coding'  },
 ]
 
@@ -62,7 +62,7 @@ export default function About() {
 
             {[
               <>I'm <strong>Shivam</strong>, a B.Tech Computer Science student at <strong>Netaji Subhas University of Technology, Delhi</strong> (Class of 2027), deeply passionate about full‑stack engineering and systems that scale.</>,
-              <>I've shipped AI-powered platforms like <strong>CareerPilot360</strong> and <strong>MedConnect360</strong>, full-stack sales dashboards, and a decentralised EVM voting system — always focused on clean code, real-time performance, and production-ready architecture.</>,
+              <>I've shipped AI-powered platforms like <strong>CareerPilot360</strong> and <strong>MedConnect360</strong> and a decentralised EVM voting system — always focused on clean code, real-time performance, and production-ready architecture.</>,
               <>Beyond code, I served as <strong>Internal Affairs Head</strong> at <strong>Ashwamedh Society</strong> (NSUT's dramatic society) — building leadership, event coordination, and team collaboration skills that translate directly into engineering teams.</>,
             ].map((text, i) => (
               <p key={i}
