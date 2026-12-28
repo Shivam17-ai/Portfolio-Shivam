@@ -49,7 +49,7 @@ const SOCIALS = [
   },
 ]
 
-const TECH_STACK = ['React.js', 'Node.js', 'MongoDB', 'Docker', 'Firebase', 'Tailwind']
+const TECH_STACK = ['HTML', 'CSS', 'React', 'JavaScript', 'Tailwind']
 
 export default function Footer() {
   const year    = new Date().getFullYear()
