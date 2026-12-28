@@ -4,9 +4,9 @@ import './Contact.css'
 const LINKS = [
   { icon: '✉️', label: 'Email',    val: 'shivam-ug23@nsut.ac.in', href: 'mailto:shivam-ug23@nsut.ac.in' },
   { icon: '📞', label: 'Phone',    val: '+91-7011428622',         href: 'tel:+917011428622' },
-  { icon: '💼', label: 'LinkedIn', val: 'linkedin.com/in/shivam', href: 'https://linkedin.com' },
-  { icon: '🐙', label: 'GitHub',   val: 'github.com/shivam',      href: 'https://github.com' },
-  { icon: '💡', label: 'LeetCode', val: 'leetcode.com/shivam',    href: 'https://leetcode.com' },
+  { icon: '💼', label: 'LinkedIn', val: 'linkedin.com/in/shivam-7814872a7', href: 'https://www.linkedin.com/in/shivam-7814872a7/' },
+  { icon: '🐙', label: 'GitHub',   val: 'github.com/Shivam17-ai',             href: 'https://github.com/Shivam17-ai' },
+  { icon: '💡', label: 'LeetCode', val: 'leetcode.com/u/Chem_Panther_1769',   href: 'https://leetcode.com/u/Chem_Panther_1769/' },
 ]
 
 export default function Contact() {

@@ -15,7 +15,7 @@ const PROJECTS = [
       'Real-time code verdict evaluation via Firebase',
       'Frontend on Vercel, backend on Render',
     ],
-    github: 'https://github.com',
+    github: 'https://github.com/Shivam17-ai',
     live: '#',
   },
   {
@@ -31,7 +31,7 @@ const PROJECTS = [
       'Live queue management & SOS via Socket.IO & Twilio',
       'Full telemedicine, appointments & prescriptions flow',
     ],
-    github: 'https://github.com',
+    github: 'https://github.com/Shivam17-ai',
     live: '#',
   },
   {
@@ -47,7 +47,7 @@ const PROJECTS = [
       '3-database sequential storage for tamper-proof audit trails',
       'Double-decryption & cross-referencing to prevent duplicate votes',
     ],
-    github: 'https://github.com',
+    github: 'https://github.com/Shivam17-ai',
     live: null,
   },
   {
@@ -62,7 +62,7 @@ const PROJECTS = [
       'Responsive across all device types',
       'Collaborated with content teams & deployed via Netlify',
     ],
-    github: 'https://github.com',
+    github: 'https://github.com/Shivam17-ai',
     live: '#',
   },
 ]
