@@ -1,0 +1,169 @@
+.ls-wrap {
+  position: fixed;
+  inset: 0;
+  background: var(--bg-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  overflow: hidden;
+}
+
+.ls-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(124,58,237,0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(124,58,237,0.07) 1px, transparent 1px);
+  background-size: 48px 48px;
+  animation: gridFade 1.2s var(--ease-out) forwards;
+  pointer-events: none;
+}
+
+.ls-scan {
+  position: absolute;
+  left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--accent-purple), var(--accent-blue), transparent);
+  box-shadow: 0 0 24px rgba(124,58,237,0.9), 0 0 60px rgba(124,58,237,0.4);
+  animation: scanLine 2.2s linear infinite;
+  z-index: 2;
+}
+
+.ls-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  pointer-events: none;
+}
+.ls-orb-1 {
+  width: 500px; height: 500px;
+  top: -150px; right: -150px;
+  background: rgba(124,58,237,0.14);
+  animation: orb1 10s ease-in-out infinite;
+}
+.ls-orb-2 {
+  width: 350px; height: 350px;
+  bottom: -100px; left: -100px;
+  background: rgba(6,182,212,0.09);
+  animation: orb2 12s ease-in-out infinite;
+}
+
+.ls-content {
+  text-align: center;
+  z-index: 3;
+  position: relative;
+}
+
+.ls-logo {
+  font-family: var(--font-mono);
+  font-size: 4rem;
+  line-height: 1;
+  margin-bottom: 1rem;
+  animation: float 3s ease-in-out infinite;
+  position: relative;
+}
+.ls-logo::after {
+  content: '';
+  position: absolute;
+  bottom: -8px; left: 50%;
+  transform: translateX(-50%);
+  width: 60px; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--accent-purple), transparent);
+}
+
+.ls-bracket { color: var(--accent-blue); }
+.ls-letter {
+  color: var(--accent-purple-light);
+  text-shadow: 0 0 40px rgba(124,58,237,0.9), 0 0 80px rgba(124,58,237,0.4);
+}
+
+.ls-name {
+  font-family: var(--font-head);
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: 0.5em;
+  color: var(--text-primary);
+  margin-top: 1.5rem;
+  margin-bottom: 0.3rem;
+  animation: fadeIn 0.8s 0.3s var(--ease-out) both;
+}
+
+.ls-role {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  margin-bottom: 2.5rem;
+  animation: fadeIn 0.8s 0.5s var(--ease-out) both;
+}
+
+.ls-bar-track {
+  width: 260px;
+  height: 2px;
+  background: rgba(255,255,255,0.06);
+  border-radius: 2px;
+  margin: 0 auto 1rem;
+  position: relative;
+  overflow: visible;
+}
+
+.ls-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent-purple), var(--accent-blue));
+  border-radius: 2px;
+  transition: width 0.12s linear;
+  position: relative;
+}
+
+.ls-bar-glow {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 6px; height: 6px;
+  background: var(--accent-blue);
+  border-radius: 50%;
+  box-shadow: 0 0 12px var(--accent-blue), 0 0 24px var(--accent-blue);
+  transition: left 0.12s linear;
+  pointer-events: none;
+}
+
+.ls-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  animation: fadeIn 0.8s 0.6s both;
+}
+
+.ls-pct {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--accent-blue);
+  min-width: 36px;
+}
+
+.ls-dots {
+  display: flex;
+  gap: 4px;
+}
+.ls-dots span {
+  width: 4px; height: 4px;
+  background: var(--text-muted);
+  border-radius: 50%;
+  animation: bounce 1.2s ease-in-out infinite;
+}
+.ls-dots span:nth-child(2) { animation-delay: 0.15s; }
+.ls-dots span:nth-child(3) { animation-delay: 0.3s; }
+
+/* Corner brackets */
+.ls-corner {
+  position: absolute;
+  width: 22px; height: 22px;
+  animation: fadeIn 1s 0.4s both;
+}
+.ls-tl { top: 28px; left: 28px; border-top: 1.5px solid rgba(124,58,237,0.5); border-left: 1.5px solid rgba(124,58,237,0.5); }
+.ls-tr { top: 28px; right: 28px; border-top: 1.5px solid rgba(124,58,237,0.5); border-right: 1.5px solid rgba(124,58,237,0.5); }
+.ls-bl { bottom: 28px; left: 28px; border-bottom: 1.5px solid rgba(124,58,237,0.5); border-left: 1.5px solid rgba(124,58,237,0.5); }
+.ls-br { bottom: 28px; right: 28px; border-bottom: 1.5px solid rgba(124,58,237,0.5); border-right: 1.5px solid rgba(124,58,237,0.5); }

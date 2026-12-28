@@ -1,0 +1,52 @@
+/* ============================================================
+   CUSTOM CURSOR
+   ============================================================ */
+
+/* ── Dot: moves instantly with cursor — zero lag ── */
+.cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 10px;
+  height: 10px;
+  background: var(--accent-purple-light);
+  border-radius: 50%;
+  pointer-events: none;
+  will-change: transform;
+  z-index: 99999;
+  box-shadow: 0 0 8px rgba(124, 58, 237, 0.85);
+  /* NO transition at all — must move at exact cursor speed */
+}
+
+/* ── Ring: position + scale handled entirely by JS rAF ── */
+.cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 38px;
+  height: 38px;
+  border: 1.5px solid rgba(124, 58, 237, 0.4);
+  border-radius: 50%;
+  pointer-events: none;
+  will-change: transform;
+  z-index: 99998;
+  /* Only allow color transitions — never transform or size */
+  transition: border-color 0.12s ease,
+              background   0.12s ease;
+}
+
+/* ============================================================
+   HIDE ON MOBILE / TOUCH
+   ============================================================ */
+
+@media (max-width: 768px) {
+  .cursor-dot,
+  .cursor-ring {
+    display: none;
+  }
+
+  body,
+  body * {
+    cursor: auto !important;
+  }
+}
